@@ -1,15 +1,22 @@
-JORIS PERSONAL HOCKEY TRAINING - WEBSITE
+JORIS PERSONAL HOCKEY TRAINER – WEBSITE
 
-Open index.html in een browser om de website lokaal te bekijken.
-Upload alle bestanden en de map assets naar je GitHub-repository om de online versie bij te werken.
+INHOUD
+- index.html: de website
+- style.css: vormgeving
+- script.js: mobiel menu en contactformulier
+- assets/joris-logo.webp: jouw JH-logo
+- assets/foto-1.jpg t/m foto-4.jpg: jouw vier hockeyfoto's
 
-De vier eigen foto's zijn opgenomen. De vormgeving is aangepast zodat de volledige portretfoto's beter zichtbaar blijven, ook op mobiel.
+WEBSITE ONLINE ZETTEN VIA GITHUB
+1. Open je GitHub-repository: joris-personal-hockey-trainer.
+2. Upload de bestanden en map uit deze ZIP naar de hoofdmap van de repository.
+3. Kies bij overschrijven voor de bestaande bestanden vervangen.
+4. Controleer dat de map 'assets' in de hoofdmap staat en dat daarin het logo en de vier foto's staan.
+5. Ga naar Settings > Pages. De bron moet 'Deploy from a branch', branch 'main' en map '/ (root)' zijn.
+6. Wacht tot GitHub Pages klaar is met deployen en open daarna de gepubliceerde website.
 
-NOG CONTROLEREN VOOR INLEVEREN
-- Test het contactformulier. Het opent het eigen e-mailprogramma; de bezoeker moet zelf op Verzenden drukken.
-- Controleer alle menu- en footerlinks.
-- Controleer de website op mobiel en computer.
-- Vraag toestemming als andere herkenbare personen op de foto's staan.
-- KvK-, btw- en adresgegevens zijn bewust niet verzonnen: dit is een schoolopdracht en er is geen officiële inschrijving.
-- De prijs staat als EUR 150 inclusief btw in de opdracht. Controleer met je docent of deze formulering voor de opdracht zo bedoeld is.
-- De algemene voorwaarden en privacyverklaring zijn conceptteksten en niet juridisch gecontroleerd.
+LET OP
+- De contactknop opent het e-mailprogramma van de bezoeker. De bezoeker moet de e-mail zelf nog verzenden. Er is geen server die automatisch berichten verstuurt.
+- De prijs van €150 voor 10 trainingen is opgenomen als prijs uit het schoolproject. De btw-behandeling moet bij een echte start worden gecontroleerd.
+- De algemene voorwaarden en privacyverklaring zijn conceptteksten voor de schoolopdracht en moeten vóór echt zakelijk gebruik juridisch worden gecontroleerd en aangevuld.
+- Er zijn geen KvK-nummer, btw-id of officieel vestigingsadres verzonnen.
