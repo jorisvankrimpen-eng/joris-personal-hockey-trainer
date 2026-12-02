@@ -1,0 +1,15 @@
+JORIS PERSONAL HOCKEY TRAINING - WEBSITE
+
+Open index.html in een browser om de website lokaal te bekijken.
+Upload alle bestanden en de map assets naar je GitHub-repository om de online versie bij te werken.
+
+De vier eigen foto's zijn opgenomen. De vormgeving is aangepast zodat de volledige portretfoto's beter zichtbaar blijven, ook op mobiel.
+
+NOG CONTROLEREN VOOR INLEVEREN
+- Test het contactformulier. Het opent het eigen e-mailprogramma; de bezoeker moet zelf op Verzenden drukken.
+- Controleer alle menu- en footerlinks.
+- Controleer de website op mobiel en computer.
+- Vraag toestemming als andere herkenbare personen op de foto's staan.
+- KvK-, btw- en adresgegevens zijn bewust niet verzonnen: dit is een schoolopdracht en er is geen officiële inschrijving.
+- De prijs staat als EUR 150 inclusief btw in de opdracht. Controleer met je docent of deze formulering voor de opdracht zo bedoeld is.
+- De algemene voorwaarden en privacyverklaring zijn conceptteksten en niet juridisch gecontroleerd.
